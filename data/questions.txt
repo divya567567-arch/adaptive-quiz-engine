@@ -1,0 +1,120 @@
+Easy|What is the capital of France?|Paris|London|Rome|Madrid|A
+Easy|What planet is known as the Red Planet?|Earth|Jupiter|Mars|Venus|C
+Easy|What is 5 + 5?|11|9|8|10|D
+Easy|Which language is this program written in?|C++|JavaScript|Python|Java|A
+Easy|How many days are in a week?|8|6|7|5|C
+Easy|Which keyword starts a conditional branch in C++?|cout|return|if|include|C
+Easy|Which standard stream writes to standard output?|std::cerr|std::cout|std::cin|std::clog|B
+Easy|Which is a signed integer type in C++?|float|int|double|void|B
+Easy|Which loop header can contain initialization, condition and update separated by semicolons?|do|for|while|if|B
+Easy|Which symbol ends a C++ return statement?|:|;|.|,|B
+Easy|What is the first index of a nonempty vector?|-1|2|0|1|C
+Easy|Which type stores true or false?|string|bool|double|void|B
+Easy|Which operator tests equality?|!=|=|<=|==|D
+Easy|Which symbol starts a single-line C++ comment?|**|//|!!|##|B
+Easy|What is 17 % 5 in C++?|5|2|4|3|B
+Easy|Which keyword exits the nearest loop or switch?|case|continue|break|repeat|C
+Easy|Which header declares std::vector?|<string>|<array>|<vector>|<iostream>|C
+Easy|What is 7 / 2 with C++ integer operands?|3|4|3.5|2|A
+Easy|Which data structure follows first in, first out?|Set|Heap|Stack|Queue|D
+Easy|Which container adapter follows last in, first out?|std::set|std::queue|std::stack|std::map|C
+Easy|How many bits make an octet?|4|8|32|16|B
+Easy|What is binary 101 in decimal?|7|6|5|3|C
+Easy|Which Git command displays working tree status?|git add|git status|git init|git fetch|B
+Easy|What does CPU stand for?|Core processor user|Central processing unit|Computer power unit|Central program utility|B
+Easy|Which character is the escape prefix in a regular C++ string literal?|Colon|Backslash|Slash|Ampersand|B
+Easy|Which keyword introduces a class definition in C++?|type|class|object|define|B
+Easy|Which keyword prevents reassignment of an initialized int variable?|const|public|auto|static|A
+Easy|Which operator increments an int by one?|--|++|==|**|B
+Easy|Which standard stream reads standard input?|std::cerr|std::clog|std::cout|std::cin|D
+Easy|Which function begins execution of user code in a typical hosted C++ program after global initialization?|start|main|run|init|B
+Easy|Which C++ literal represents a null pointer?|nil|null|None|nullptr|D
+Easy|Which keyword skips to the next iteration of a loop?|switch|break|continue|return|C
+Easy|What is the largest decimal digit?|8|10|1|9|D
+Easy|What is the square root of 144?|12|14|16|11|A
+Easy|How many sides does a hexagon have?|7|5|8|6|D
+Easy|Which planet is closest to the Sun?|Venus|Mars|Earth|Mercury|D
+Easy|Which ocean is largest by surface area?|Indian|Pacific|Arctic|Atlantic|B
+Easy|Which chemical symbol represents gold?|Cu|Au|Ag|Fe|B
+Easy|What is the capital of Japan?|Kyoto|Seoul|Tokyo|Osaka|C
+Easy|Which unit measures electric current?|Watt|Volt|Ohm|Ampere|D
+Medium|Which algorithm halves a sorted search interval on each step?|Bubble sort|Depth-first search|Binary search|Linear search|C
+Medium|What is the worst-case time to scan an unsorted vector for an absent value?|Constant|Logarithmic|O(n) tight bound|Quadratic tight bound|C
+Medium|Which STL container maintains unique keys in sorted order by default?|std::vector|std::set|std::unordered_set|std::multiset|B
+Medium|Which container stores sorted key-value pairs with unique keys?|std::multimap|std::set|std::map|std::deque|C
+Medium|Which vector method appends one existing element?|front|pop_back|push_back|clear|C
+Medium|Which vector member checks bounds and throws on an invalid index?|operator[]|at|begin|back|B
+Medium|Which vector method requests capacity without changing size?|reserve|assign|erase|resize|A
+Medium|Which method returns the number of elements in a vector?|capacity|max_size|count|size|D
+Medium|What does a nonempty vector's end() represent?|The last element|One past the last element|The first element|A null pointer|B
+Medium|Which header declares std::shuffle?|<algorithm>|<utility>|<numeric>|<random>|A
+Medium|Which standard type models a value that might be absent in C++17?|std::pair|std::tuple|std::optional|std::array|C
+Medium|Which parameter avoids copying a vector and prevents modification through that parameter?|std::vector<int>&|const std::vector<int>|std::vector<int>|const std::vector<int>&|D
+Medium|Which access level is the default for class members?|public|internal|private|protected|C
+Medium|Which access level is the default for struct members?|protected|private|package|public|D
+Medium|What does a constructor primarily do?|Close a process|Destroy an object|Sort an array|Initialize an object|D
+Medium|Which symbol prefixes a destructor name?|#|!|%|~|D
+Medium|Which keyword explicitly checks a virtual function override?|const|explicit|override|static|C
+Medium|Which smart pointer models exclusive ownership?|std::optional|std::unique_ptr|std::shared_ptr|std::weak_ptr|B
+Medium|Which stream type reads from files?|std::ofstream|std::ifstream|std::ostringstream|std::ostream|B
+Medium|Which mode forces writes to the end of a file?|std::ios::binary|std::ios::in|std::ios::app|std::ios::trunc|C
+Medium|Which function reads a line including internal spaces into a string?|std::swap|std::getline|std::sort|std::stoi|B
+Medium|Which header provides std::istringstream?|<sstream>|<istream>|<fstream>|<iomanip>|A
+Medium|What does std::string("quiz").substr(1, 2) produce?|qu|u|ui|iz|C
+Medium|What is the value of 2 + 3 * 4 in C++?|20|9|24|14|D
+Medium|What is 1 << 4 in C++?|8|32|16|4|C
+Medium|What is 6 & 3 using bitwise AND?|7|5|3|2|D
+Medium|Which algorithm visits an unweighted graph in layers from a source?|Breadth-first search|Quicksort|Insertion sort|Depth-first search|A
+Medium|How many edges are in a tree with 15 vertices?|14|15|28|16|A
+Medium|Which traversal lists distinct binary search tree keys in ascending order for smaller-left ordering?|Preorder|Inorder|Level order|Postorder|B
+Medium|Which sort repeatedly swaps adjacent out-of-order elements over successive passes?|Bubble sort|Heap sort|Merge sort|Counting sort|A
+Medium|What is the average lookup complexity of std::unordered_map with well-distributed hashes?|Constant|Quadratic|Linear|Exponential|A
+Medium|Which standard algorithm sums a range given an initial value by default?|std::reverse|std::accumulate|std::find|std::count|B
+Medium|Which Git command creates a local snapshot of staged changes?|git fetch|git diff|git commit|git add|C
+Medium|Which CMake command defines an executable target?|include|project|add_library|add_executable|D
+Medium|Which SQL clause filters individual rows before grouping?|WHERE|ORDER BY|LIMIT|HAVING|A
+Medium|Which HTTP status code means Not Found?|404|500|200|301|A
+Medium|How many distinct values can 8 bits represent?|255|128|64|256|D
+Medium|What is hexadecimal FF in decimal?|256|255|225|127|B
+Medium|Which C++ scope operator qualifies a namespace member?|.|:|->|::|D
+Medium|Which keyword lets the compiler deduce a local variable type from its initializer?|using|extern|auto|typedef|C
+Hard|What happens to all existing vector iterators when push_back triggers reallocation?|Only begin changes|They remain valid|They are invalidated|Only end changes|C
+Hard|Which vector iterators does erasing one element invalidate?|Those at or after the erased position|Only the erased one|Only earlier ones|None|A
+Hard|What happens to iterators to other elements when one std::list element is erased?|They all become invalid|They stay valid|Only later ones break|Only earlier ones break|B
+Hard|Which guarantee does std::stable_sort add to sorted order?|Unique output|Equivalent elements retain relative order|Linear time|No extra memory|B
+Hard|What does std::remove return for a vector range?|The erased count|The new logical end|The first original match|A resized vector|B
+Hard|For ascending integers, which position does std::lower_bound return?|First element strictly above the key or end|Last element below the key|Always the last match|First element at least the key or end|D
+Hard|For ascending integers, what does std::upper_bound locate?|First element at least the key or end|Last element less than the key|First element greater than the key or end|First element equal to the key|C
+Hard|What does std::map<int,int>::operator[] do on a missing key?|Returns a dangling reference|Leaves the map unchanged|Inserts a zero value|Throws out_of_range|C
+Hard|Which action can invalidate all std::unordered_map iterators while preserving references to existing elements?|Calling find|Rehashing|Calling size|Calling empty|B
+Hard|What ordering must a comparator passed to std::sort induce?|Reflexive ordering|Strict weak ordering|Random ordering|Equality only|B
+Hard|What does std::move(x) itself do for a named int variable x?|Destroys x|Copies x into storage|Clears x|Casts to an rvalue reference|D
+Hard|What state is generally guaranteed for a moved-from standard library object unless specified otherwise?|Always empty|Destroyed|Always unchanged|Valid but unspecified|D
+Hard|What is the value category of the expression x when x is a named int&& parameter?|Type name|xvalue|lvalue|prvalue|C
+Hard|Given const int n = 3, what type does auto x = n deduce for x?|const int&|int|const int|int&|B
+Hard|Given int x, what type is decltype((x))?|int|int&|const int|int&&|B
+Hard|Which C++17 feature allows auto [x, y] = pairValue for an std::pair?|Fold expressions|Structured bindings|Variable templates|Concepts|B
+Hard|Which keyword discards the unselected branch during template instantiation in if constexpr?|constexpr|volatile|const|inline|A
+Hard|Which standard pointer can observe a shared object without increasing its strong reference count?|std::unique_ptr|std::weak_ptr|std::nullptr_t|std::shared_ptr|B
+Hard|Which design ties resource cleanup to object lifetime?|Type erasure|RAII|Polling|Memoization|B
+Hard|In what order are nonstatic data members initialized in a constructor?|Declaration order|Initializer list order|Reverse declaration order|Alphabetical order|A
+Hard|In what order are fully constructed automatic objects destroyed on normal exit from the same block?|Address order|Size order|Reverse construction order|Construction order|C
+Hard|Which destructor permits safe polymorphic deletion of a derived object through a public base destructor in C++17?|Virtual destructor|Deleted destructor|Nonvirtual destructor|Static destructor|A
+Hard|What is lost when copying a derived object into a plain base object by value?|Derived-specific state|The source object's lifetime|The base subobject|All base fields|A
+Hard|What happens when an exception escapes a noexcept function?|The caller catches it normally|It automatically retries|std::terminate is called|It returns zero|C
+Hard|Which exception does value() throw on an empty std::optional<int>?|std::bad_optional_access|std::invalid_argument|std::out_of_range|std::bad_alloc|A
+Hard|What does std::accumulate on doubles with initial value 0 use as its accumulator type?|float|int|long double|double|B
+Hard|Which lambda capture stores a copy of local int x and a reference to local int y?|[x, &y]|[x, y]|[&x, y]|[&x, &y]|A
+Hard|What is the default top element of a nonempty std::priority_queue<int>?|Smallest value|Largest value|Most recently inserted value|Earliest inserted value|B
+Hard|What is the tight worst-case time for building a binary heap by bottom-up heapification of n elements?|Theta(n squared)|Theta(n)|Theta(n log n)|Theta(log n)|B
+Hard|Which graph property is necessary and sufficient for a directed graph to have a topological order?|Exactly one source|Connectedness|All edges have positive weights|No directed cycles|D
+Hard|Which shortest-path algorithm handles negative edges and detects reachable negative cycles?|Prim|Bellman-Ford|Kruskal|Standard Dijkstra|B
+Hard|How many edges are in a complete simple undirected graph with 10 vertices?|90|100|55|45|D
+Hard|What is the tight asymptotic solution to T(n) = 2T(n/2) + n with constant base cost?|Theta(n log n)|Theta(n)|Theta(n squared)|Theta(log n)|A
+Hard|What is the tight worst-case search time in an unbalanced binary search tree of n nodes?|Theta(n log n)|Theta(1)|Theta(log n)|Theta(n)|D
+Hard|How many leaves does a perfect binary tree of height 5 have if height counts edges?|16|63|31|32|D
+Hard|Which structure efficiently supports merging disjoint sets and testing connectivity?|Union-find|Circular buffer|Stack|Bloom filter|A
+Hard|Which technique caches recursive subproblem results for later reuse?|Partitioning|Memoization|Backtracking alone|Heapification|B
+Hard|What is the tight space complexity of a dense adjacency matrix for V vertices?|Theta(1)|Theta(V)|Theta(log V)|Theta(V squared)|D
+Hard|Which C++17 mutex wrapper locks multiple supplied mutexes with deadlock avoidance on construction?|std::condition_variable|std::lock_guard|std::unique_lock|std::scoped_lock|D
+Hard|What is the C++17 behavior of signed int addition when the mathematical result exceeds INT_MAX?|Saturation at INT_MAX|A required exception|Guaranteed wraparound|Undefined behavior|D
